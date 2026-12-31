@@ -1,6 +1,6 @@
 # Plantilla del README del proyecto 2710
 
-# Nombre de la Aplicación
+# Participación política y campañas
 
 ## Descripción
 Breve descripción del sistema de software, el problema que busca solucionar y el contexto general del proyecto.
